@@ -24,7 +24,7 @@ Since 2022, there has been a noticeable shift in consumer-grade motherboards whe
 
 #### GPU
 - **Model:** NVIDIA Tesla P4 GPUs **X2**
-Hardware-Accelerated Video Engine 1x Decode Engine, 2x Encode Engines utilising a total of 32 PCIe lanes to handle H.264 video decode and encode processing tasks. [NVIDIA Tesla P4](https://images.nvidia.com/content/pdf/tesla/184457-Tesla-P4-Datasheet-NV-Final-Letter-Web.pdf) As of 2024, once can bag a Tesla P4 for AUD $175.00 through eBay.
+Hardware-Accelerated Video Engine 1x Decode Engine, 2x Encode Engines utilising a total of 32 PCIe lanes to handle H.264 video decode and encode processing tasks. [NVIDIA Tesla P4](https://images.nvidia.com/content/pdf/tesla/184457-Tesla-P4-Datasheet-NV-Final-Letter-Web.pdf) As of 2024, 1 x NVIDIA Tesla P4 for AUD $175.00 through eBay.
 
 #### Additional PCIe Hardware
 - **TBS 6522 Quad Receiver:** Uses 4 PCIe lanes.
