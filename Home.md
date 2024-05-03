@@ -2,7 +2,7 @@
 
 Welcome to the **DATV Repeater** project! This repository hosts the source code for a software-derived Digital Amateur Television (DATV) Repeater.
 
-The concept of this repeater was developed during the COVID-19 lockdowns, inspired by the [Voctomix](https://github.com/voc/voctomix) project. Our implementation primarily borrows ideas from Voctomix but leverages the concurrency and parallelism capabilities of Go's parallelism for enhanced performance. This software is exclusively used by the Geelong Amateur Radio Club (GARC) for the club's DATV repeater VK3RGL, located at their Mt Anakie repeater site, 15 km from Geelong. [Learn more about GARC](https://www.vk3atl.org).
+The concept of this repeater was developed during the COVID-19 lockdowns, inspired by the [Voctomix](https://github.com/voc/voctomix) project. Our implementation primarily borrows ideas from Voctomix but leverages the concurrency and parallelism capabilities of Go's parallelism for enhanced performance. This software is exclusively used by the Geelong Amateur Radio Club (GARC) for the club's DATV repeater VK3RGL, located at their Mt Anakie repeater site, 30 km Northwest from the Geelong townhall. [Learn more about GARC](https://www.vk3atl.org).
 
 ## Features
 
