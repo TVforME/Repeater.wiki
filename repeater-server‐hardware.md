@@ -23,7 +23,8 @@ Since 2022, there has been a noticeable shift in consumer-grade motherboards whe
 - **Configuration:** [2 x 32GB 32000 RDIMM](https://www.skycomp.com.au/micron-32gb-ddr4-3200-rdimm-1rx4-cl22-ecc-registered-server-memory-3yr-wty-926439.html) at AUD $160 each, totalling $320.
 
 #### GPU
-- **Model:** 2 x NVIDIA Tesla P4 GPUs, utilising a total of 32 PCIe lanes to handle intensive H.264 video decode and encode processing tasks.
+- **Model:** NVIDIA Tesla P4 GPUs, X2 utilising a total of 32 PCIe lanes to handle intensive H.264 video decode and encode processing tasks.
+Hardware-Accelerated Video Engine1x Decode Engine, 2x Encode Engines.
 [NVIDIA Tesla P4](https://images.nvidia.com/content/pdf/tesla/184457-Tesla-P4-Datasheet-NV-Final-Letter-Web.pdf)
 
 #### Additional PCIe Hardware
