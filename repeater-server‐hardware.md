@@ -1,7 +1,11 @@
 ## Repeater Server Hardware
 
 The VK3RGL DATV repeater uses some impressive hardware to get the job done.
-Despite 2019 hardware, AMD is the choice primarily for AMD's amount of PCIe lines and slots available on the motherboard. Have you noticed, later consumer motherboards are limited with available PCIe slots, opting to provide users with additional M.2 slots?  Since the repeater is reliant on PCIe throughput, the AsRock Rome8-2t was selected.
+Despite predate 2019 server grade hardware, AMD™ has been chosen over Intel® Xeon® primarily for AMD's PCIe line count. More PCIe lanes gives greater amount of PCIe slots on an AMD motherboard. 
+
+Have you noticed since 2022, consumer grade motherboards have limited PCIe slots available, opting to provide users with additional M.2 slots?  The repeater is reliant on PCIe throughput, therefore the choice although expensive was the AsRock Rome8-2t.
+
+## AsRock Rome8-2t
 
 -  x128 PCIe lines.
 - Onboard BMC (allowing complete remote operation of the board and running OS)
