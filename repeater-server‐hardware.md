@@ -1,1 +1,1 @@
-[Link Text](https://github.com/username/repository/wiki/Custom-Wiki-Page-Title)
+[AsRock Rome8-2T](https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T#Specifications)
