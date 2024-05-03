@@ -3,7 +3,7 @@
 The VK3RGL DATV repeater relies on robust server-grade hardware, utilising AMD's architecture over Intel® Xeon® primarily due to the significant number of PCIe lanes AMD architecture provides. With up to 128 PCIe lanes available, this architecture allows for an expanded array of PCIe slots on the motherboard—essential for accommodating numerous hardware components. Notably, these lanes are shared with other onboard features such as M.2 slots, USB 3.2 controllers, and network controllers, yet the capacity remains impressive. ❤
 
 ### 👀 Trends in Consumer Motherboards
-Since 2022, there has been a noticeable shift in consumer-grade motherboards where PCIe slots have been reduced in favour of additional M.2 slots. This trend doesn't align with the needs of our repeater, which depends heavily on PCIe throughput, hence our preference for motherboards with more PCIe options.
+Since 2022, there has been a noticeable shift in consumer-grade motherboards where PCIe slots have been reduced in favour of additional M.2 slots. This trend doesn't align with the needs of our repeater, which depends heavily on PCIe throughput, hence our preference for motherboards with more PCIe options with added cost.
 
 ### Hardware Details
 
