@@ -1,6 +1,6 @@
 # Repeater
 
-Welcome to my **DATV Repeater** project! This repository hosts the source code for a fully software derived DATV (**D**igital **A**mateur **T**ele**V**ision ) Repeater using the GStreamer Framework wrapped in GO. The software is used exclusively by the GARC (Geelong Amateur Radio Club) VK3RGL's DATV repeater located at their Mt Anakie site. [Geelong Amateur Radio Club](www.vk3atl.org)
+Welcome to my **DATV Repeater** project! This repository hosts the source code for a fully software derived DATV (**D**igital **A**mateur **T**ele**V**ision ) Repeater using the GStreamer Framework wrapped in GO. The software is used exclusively by the GARC (Geelong Amateur Radio Club) VK3RGL's DATV repeater located at their Mt Anakie site. [Geelong Amateur Radio Club](https://www.vk3atl.org)
 
 ## Features
 - Runs completely as a service, No GUI.. There are reasons why no GUI.
