@@ -1,8 +1,8 @@
 ## Repeater Server Hardware
 
 The VK3RGL DATV repeater uses some impressive hardware to get the job done.
-Despite predate 2019 server grade hardware, AMD™ has been chosen over Intel® Xeon® primarily for AMD's PCIe x128 lane count. More PCIe lanes gives greater amount of PCIe slots on an AMD motherboard. 
-
+Despite predated 2019 server grade hardware, AMD™ architecture was a key factor over Intel® Xeon® primarily for AMD's greater PCIe lane count. With x128 of PCIe lanes, gives greater amount of PCIe slots on an AMD motherboard to place hardware. Not all x128 lanes are available to slots shared with M.2 and USB 3.2 and network controllers. x128 is impressive all the same. ❤
+👀
 Have you noticed since 2022, consumer grade motherboards have limited PCIe slots available, opting to provide users with additional M.2 slots?  The repeater is reliant on PCIe throughput, therefore the choice although expensive was the AsRock Rome8-2t.
 
 ## AsRock Rome8-2t
