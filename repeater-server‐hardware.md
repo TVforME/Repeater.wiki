@@ -1,39 +1,34 @@
 ## Repeater Server Hardware
 
-The VK3RGL DATV repeater uses some impressive hardware to get the job done.
-Despite predated 2019 server grade hardware, AMD™ architecture was a key factor over Intel® Xeon® primarily for AMD's greater PCIe lane count. With x128 of PCIe lanes, gives greater amount of PCIe slots on an AMD motherboard to place hardware. Not all x128 lanes are available to slots shared with M.2 and USB 3.2 and network controllers. x128 is impressive all the same. ❤
+The VK3RGL DATV repeater relies on robust server-grade hardware, utilising AMD's architecture over Intel® Xeon® primarily due to the significant number of PCIe lanes AMD provides. With up to 128 PCIe lanes available, this architecture allows for an expanded array of PCIe slots on the motherboard—essential for accommodating numerous hardware components. Notably, these lanes are shared with other onboard features such as M.2 slots, USB 3.2 controllers, and network controllers, yet the capacity remains impressive.
 
-## 👀
-Have you noticed since 2022, consumer grade motherboards have limited PCIe slots available, opting to provide users with additional M.2 slots?  The repeater is reliant on PCIe throughput, therefore the choice although expensive was the AsRock Rome8-2t.
+### Trends in Consumer Motherboards
+Since 2022, there has been a noticeable shift in consumer-grade motherboards where PCIe slots have been reduced in favour of additional M.2 slots. This trend doesn't align with the needs of our repeater, which depends heavily on PCIe throughput, hence our preference for motherboards with more PCIe options.
 
-## AsRock Rome8-2t
--  x128 PCIe lines.
-- Onboard BMC (allowing complete remote operation of the board and running OS)
-- Use Registered DDR4 DIMM RAM.
-- 2 x 10Gb Ethernet interfaces
-- Basic Display 512M VGA
-- Minus gimics, Wifi and sound etc
+### Hardware Details
 
-## PCIe (hardware)
+#### AsRock Rome8-2T Motherboard
+- **PCIe Lanes:** 128 lines, ensuring ample throughput for multiple devices.
+- **Remote Management:** Onboard BMC for complete remote operation, including OS management.
+- **Memory:** Supports Registered DDR4 DIMM RAM.
+- **Network:** Dual 10Gb Ethernet interfaces.
+- **Display:** Basic 512MB VGA, minimising unnecessary features like WiFi and sound hardware on the motherboard. Think Server grade NOT consumer grade.
 
-2 x NVIDIA Tesla P4's  each having x16 lines (x32 lanes)
-1 x TSB 6522 (x4 lanes)
-1 x Decklink Duo2 (x8 lanes)
-1 x [DekTec DTA-2116 All-Standard 0-3GHz Modulator](https://www.dektec.com/products/PCIe/DTA-2116/) (x4 Lanes)
+[More about the AsRock Rome8-2T](https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T#Specifications), including a detailed review of its capabilities and performance [here](https://www.servethehome.com/asrock-rack-romed8-2t-review-an-atx-amd-epyc-platform/).
 
+#### CPU
+- **Model:** [AMD EPYC 7F52](https://www.amd.com/en/products/cpu/amd-epyc-7f52) - Balancing speed and cores, it offers 3.9 GHz turbo with 16 cores/32 threads, available in the second-hand market for approximately AUD $500-$550.
 
-## Motherboard
-[AsRock Rome8-2T](https://www.asrockrack.com/general/productdetail.asp?Model=ROMED8-2T#Specifications)
- The AsRock motherboard is elite in performance. Despite its AUD $1300 AUD, the Rome8 has good reviews with remote management and visualisation of performance through the BMC without needing to connect to the OS.  Here's a Link to the BMC review.  [AsRock Rome8-2t Review] (https://www.servethehome.com/asrock-rack-romed8-2t-review-an-atx-amd-epyc-platform/#:~:text=Overall%2C%20the%20ASRock%20Rack%20ROMED8,of%20chassis%20engineering%20behind%20it.)
+#### RAM
+- **Configuration:** [2 x 32GB 32000 RDIMM](https://www.skycomp.com.au/micron-32gb-ddr4-3200-rdimm-1rx4-cl22-ecc-registered-server-memory-3yr-wty-926439.html) at AUD $160 each, totaling $320.
 
-## CPU
-[AMD EPYC 7F52](https://www.amd.com/en/products/cpu/amd-epyc-7f52)
-Compromise on Speed and cores 3.9Ghz turbo,16 cores/32 threads
-These are available in the S/H market for AUD $500-$550
+#### GPU
+- **Model:** 2 x NVIDIA Tesla P4 GPUs, utilizing a total of 32 PCIe lanes to handle intensive video processing tasks.
 
-## RAM  (Registered)
-[2 x 32Gb 32000 RDIMM](https://www.skycomp.com.au/micron-32gb-ddr4-3200-rdimm-1rx4-cl22-ecc-registered-server-memory-3yr-wty-926439.html)
-2 x AUD $160ea Totalling $320.00
+#### Additional PCIe Hardware
+- **TBS 6522 Quad Receiver:** Uses 4 PCIe lanes.
+- **Blackmagic Design Decklink Duo 2:** Utilizes 8 PCIe lanes.
+- **[DekTec DTA-2116 All-Standard 0-3GHz Modulator](https://www.dektec.com/products/PCIe/DTA-2116/):** Requires 4 PCIe lanes.
 
-## GPU
-2 x NVIDIA Tesla P4's 
+This configuration underlines the repeater's heavy reliance on advanced server hardware to manage and transmit high-quality digital video streams efficiently.
+
