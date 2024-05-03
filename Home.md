@@ -17,9 +17,9 @@ The concept of this repeater was developed during the COVID-19 lockdowns, inspir
 
 ## Requirements
 
-- Server Hardware.[Link Text](https://github.com/username/repository/wiki/Custom-Wiki-Page-Title)
+- [Repeater Server Hardware](https://github.com/TVforME/Repeater/wiki/repeater-server%E2%80%90hardware)
 - Ubuntu 24.04 LTS (desktop/server)
-- GStreamer > 1.24.0 to use later plugins.
+- [GStreamer > 1.24.0](https://gitlab.freedesktop.org/gstreamer/)
 - nvh264enc and nvh264dec for Nvidia GPU acceleration
 
 ## Dependencies
