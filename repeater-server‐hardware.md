@@ -1,0 +1,1 @@
+[Link Text](https://github.com/username/repository/wiki/Custom-Wiki-Page-Title)
